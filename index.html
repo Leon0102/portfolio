@@ -7,57 +7,86 @@
     <meta name="description" content="Linh Nguyen (Nguyen Le Hoang Linh) is a full-stack developer in Da Nang, Vietnam. NestJS microservices at work, plus two products built and run alone: Leonia and DeskQuant.">
     <meta property="og:title" content="Linh Nguyen, full-stack developer in Da Nang">
     <meta property="og:description" content="NestJS microservices at work, plus two products built and run alone: Leonia and DeskQuant.">
-    <meta property="og:image" content="https://leon0102.github.io/portfolio/shots/leonia.jpg">
+    <meta property="og:image" content="https://leon0102.github.io/portfolio/shots/og.jpg">
     <meta property="og:type" content="website">
-    <meta name="theme-color" content="#0e1012">
-    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%230e1012'/%3E%3Cpath d='M10 8v16h12' fill='none' stroke='%23ff7a45' stroke-width='4'/%3E%3C/svg%3E">
+    <meta name="theme-color" content="#dfeafb">
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='9' fill='%230d1b4c'/%3E%3Cpath d='M11 8v16h11' fill='none' stroke='%23a8c6f6' stroke-width='4.5' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@75..125,400..800&family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="style.css?v=2">
+    <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500..800&family=Hanken+Grotesk:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css?v=3">
 </head>
 <body>
     <a class="skip" href="#work">Skip to work</a>
 
+    <div class="bg" aria-hidden="true">
+        <i class="blob blob-a"></i>
+        <i class="blob blob-b"></i>
+        <i class="blob blob-c"></i>
+    </div>
+
     <header class="top" id="top">
-        <div class="wrap top-row">
-            <a class="top-name" href="#">Linh Nguyen</a>
+        <div class="top-pill">
+            <a class="top-name" href="#"><b>L</b>Linh Nguyen</a>
             <nav class="top-nav" aria-label="Sections">
+                <span class="nav-ink" aria-hidden="true"></span>
                 <a href="#work">Products</a>
                 <a href="#pages">Landing pages</a>
                 <a href="#client">Client work</a>
                 <a href="#path">Experience</a>
             </nav>
-            <div class="top-actions">
-                <a class="btn btn-quiet" href="CV-NguyenLeHoangLinh.pdf" download>CV</a>
-                <a class="btn" href="#contact">Contact</a>
-            </div>
+            <a class="btn btn-navy btn-s" href="#contact" data-magnet>Contact</a>
         </div>
     </header>
 
     <main>
-        <section class="intro wrap">
-            <h1 class="intro-title" aria-label="I build the backend, then the product that runs on it.">
-                <span class="line"><span>I build the backend,</span></span>
-                <span class="line"><span>then the product</span></span>
-                <span class="line"><span>that runs on <em>it</em>.</span></span>
-            </h1>
-            <div class="intro-body">
-                <p class="intro-lead">
-                    I'm Linh, a full-stack developer in Da Nang, Vietnam. During the week I work on NestJS microservices at Savvycom. On my own time I design, build and run two small products, from the database to the checkout page.
-                </p>
-                <dl class="facts">
-                    <div><dt>Now</dt><dd>Full-stack developer, Savvycom Software</dd></div>
-                    <div><dt>Mostly</dt><dd>NestJS, React, Next.js, PostgreSQL</dd></div>
-                    <div><dt>Speaks</dt><dd>Vietnamese, English</dd></div>
-                </dl>
+        <section class="hero" id="hero">
+            <canvas class="dots" id="dots" aria-hidden="true"></canvas>
+            <div class="wrap hero-grid">
+                <div class="hero-copy">
+                    <p class="badge"><i></i>Full-stack developer in Da Nang</p>
+                    <h1 class="hero-title" aria-label="I build the backend, then ship the product.">
+                        <span class="split" data-split>I build the</span>
+                        <span class="split" data-split data-delay="4">backend, then</span>
+                        <span class="hero-last">
+                            <span class="split" data-split data-delay="8">ship the</span>
+                            <span class="rot" id="rot" data-rotate="product.|landing page.|admin console.|checkout."><span class="rot-inner">product.</span></span>
+                        </span>
+                    </h1>
+                    <p class="hero-lead" data-words>
+                        I'm Linh. During the week I work on NestJS microservices at Savvycom. On my own time I design, build and run two small products, from the database to the checkout page.
+                    </p>
+                    <div class="hero-cta">
+                        <a class="btn btn-navy" href="#work" data-magnet>See the work <span aria-hidden="true">↓</span></a>
+                        <a class="btn btn-ghost" href="CV-NguyenLeHoangLinh.pdf" download data-magnet>Download CV</a>
+                    </div>
+                    <ul class="stats">
+                        <li><b data-count="2">2</b><span>products live</span></li>
+                        <li><b data-count="5">5</b><span>client platforms</span></li>
+                        <li><b data-count="4">4</b><span>years shipping</span></li>
+                    </ul>
+                </div>
+
+                <div class="stack" id="stack" aria-hidden="true">
+                    <div class="stack-item s1" data-depth="14"><div class="stack-card"><img src="shots/deskquant-watch.jpg" width="1440" height="820" alt=""></div></div>
+                    <div class="stack-item s2" data-depth="26"><div class="stack-card"><img src="shots/cay-but-chi.jpg" width="1440" height="820" alt=""></div></div>
+                    <div class="stack-item s3" data-depth="40"><div class="stack-card"><img src="shots/leonia.jpg" width="1440" height="820" alt=""></div></div>
+                    <span class="chip chip-a" data-depth="60">NestJS</span>
+                    <span class="chip chip-b" data-depth="52">Next.js</span>
+                    <span class="chip chip-c" data-depth="70">PostgreSQL</span>
+                </div>
             </div>
         </section>
 
+        <div class="band" aria-hidden="true">
+            <div class="band-row" data-marquee="1">NestJS / GraphQL federation / Kafka / PostgreSQL / Redis / Elasticsearch / gRPC / RabbitMQ / </div>
+            <div class="band-row band-row-alt" data-marquee="-1">React / Next.js / Angular / Tailwind / TanStack / Docker / nginx / Playwright / </div>
+        </div>
+
         <section class="section wrap" id="work">
-            <header class="section-head" data-reveal>
-                <h2>My own products</h2>
-                <p>Both are live. I did the design, the code, the payments and the servers.</p>
+            <header class="section-head">
+                <h2 data-words>My own products</h2>
+                <p data-reveal>Both are live. I did the design, the code, the payments and the servers.</p>
             </header>
 
             <article class="case" data-reveal>
@@ -69,24 +98,26 @@
                     </p>
                     <dl class="specs">
                         <div><dt>What I built</dt><dd>Hub, three apps, email-code sign-in, a one-time pass paid by bank transfer or card, licenses issued by webhook, an admin page, end-to-end tests in CI.</dd></div>
-                        <div><dt>Stack</dt><dd class="mono">Next.js 16 · React 19 · Vite · Tailwind 4 · Node + SQLite · Docker · nginx · Playwright</dd></div>
+                        <div><dt>Stack</dt><dd class="tags"><span>Next.js 16</span><span>React 19</span><span>Vite</span><span>Tailwind 4</span><span>Node + SQLite</span><span>Docker</span><span>Playwright</span></dd></div>
                     </dl>
-                    <a class="go" href="https://leonia.page" target="_blank" rel="noopener">leonia.page <span aria-hidden="true">↗</span></a>
+                    <a class="btn btn-navy" href="https://leonia.page" target="_blank" rel="noopener" data-magnet>leonia.page <span aria-hidden="true">↗</span></a>
                 </div>
-                <div class="frame" data-frame>
-                    <div class="frame-bar"><span class="frame-url" data-url>leonia.page</span></div>
-                    <div class="frame-view">
-                        <img class="on" src="shots/leonia.jpg" width="1440" height="820" alt="Leonia home page: Make your shop look like a real brand">
-                        <img src="shots/leonia-page.jpg" width="1440" height="820" loading="lazy" alt="Leonia Page, the link-in-bio builder">
-                        <img src="shots/leonia-clip.jpg" width="1440" height="820" loading="lazy" alt="Leonia Clip, the promo video maker">
-                        <img src="shots/leonia-look.jpg" width="1440" height="820" loading="lazy" alt="Leonia Look, the color and font finder">
-                    </div>
-                    <div class="tabs" role="tablist" aria-label="Leonia screens">
-                        <span class="tab-pill" aria-hidden="true"></span>
-                        <button role="tab" aria-selected="true" data-u="leonia.page">Home</button>
-                        <button role="tab" aria-selected="false" data-u="page.leonia.page">Page</button>
-                        <button role="tab" aria-selected="false" data-u="clip.leonia.page">Clip</button>
-                        <button role="tab" aria-selected="false" data-u="look.leonia.page">Look</button>
+                <div class="lift">
+                    <div class="frame" data-frame data-tilt>
+                        <div class="frame-bar"><i></i><i></i><i></i><span class="frame-url" data-url>leonia.page</span></div>
+                        <div class="frame-view">
+                            <img class="on" src="shots/leonia.jpg" width="1440" height="820" alt="Leonia home page: Make your shop look like a real brand">
+                            <img src="shots/leonia-page.jpg" width="1440" height="820" loading="lazy" alt="Leonia Page, the link-in-bio builder">
+                            <img src="shots/leonia-clip.jpg" width="1440" height="820" loading="lazy" alt="Leonia Clip, the promo video maker">
+                            <img src="shots/leonia-look.jpg" width="1440" height="820" loading="lazy" alt="Leonia Look, the color and font finder">
+                        </div>
+                        <div class="tabs" role="tablist" aria-label="Leonia screens">
+                            <span class="tab-pill" aria-hidden="true"></span>
+                            <button role="tab" aria-selected="true" data-u="leonia.page">Home</button>
+                            <button role="tab" aria-selected="false" data-u="page.leonia.page">Page</button>
+                            <button role="tab" aria-selected="false" data-u="clip.leonia.page">Clip</button>
+                            <button role="tab" aria-selected="false" data-u="look.leonia.page">Look</button>
+                        </div>
                     </div>
                 </div>
             </article>
@@ -100,64 +131,73 @@
                     </p>
                     <dl class="specs">
                         <div><dt>What I built</dt><dd>A NestJS API with scheduled crawls and page diffing, a Next.js front end served on three subdomains, plans and billing, a help chat that answers from the docs, backups and uptime checks.</dd></div>
-                        <div><dt>Stack</dt><dd class="mono">NestJS 12 · Next.js 16 · PostgreSQL 16 · Python · Docker · nginx · Cloudflare</dd></div>
+                        <div><dt>Stack</dt><dd class="tags"><span>NestJS 12</span><span>Next.js 16</span><span>PostgreSQL 16</span><span>Python</span><span>Docker</span><span>Cloudflare</span></dd></div>
                     </dl>
-                    <a class="go" href="https://deskquant.online" target="_blank" rel="noopener">deskquant.online <span aria-hidden="true">↗</span></a>
+                    <a class="btn btn-navy" href="https://deskquant.online" target="_blank" rel="noopener" data-magnet>deskquant.online <span aria-hidden="true">↗</span></a>
                 </div>
-                <div class="frame" data-frame>
-                    <div class="frame-bar"><span class="frame-url" data-url>watch.deskquant.online</span></div>
-                    <div class="frame-view">
-                        <img class="on" src="shots/deskquant-watch.jpg" width="1440" height="820" loading="lazy" alt="DeskQuant Watch: get told when a competitor changes their pricing page">
-                        <img src="shots/deskquant-ai.jpg" width="1440" height="820" loading="lazy" alt="DeskQuant AI, the AI search audit">
-                        <img src="shots/deskquant.jpg" width="1440" height="820" loading="lazy" alt="DeskQuant overview page">
-                    </div>
-                    <div class="tabs" role="tablist" aria-label="DeskQuant screens">
-                        <span class="tab-pill" aria-hidden="true"></span>
-                        <button role="tab" aria-selected="true" data-u="watch.deskquant.online">Watch</button>
-                        <button role="tab" aria-selected="false" data-u="ai.deskquant.online">AI</button>
-                        <button role="tab" aria-selected="false" data-u="deskquant.online">Overview</button>
+                <div class="lift">
+                    <div class="frame" data-frame data-tilt>
+                        <div class="frame-bar"><i></i><i></i><i></i><span class="frame-url" data-url>watch.deskquant.online</span></div>
+                        <div class="frame-view">
+                            <img class="on" src="shots/deskquant-watch.jpg" width="1440" height="820" loading="lazy" alt="DeskQuant Watch: get told when a competitor changes their pricing page">
+                            <img src="shots/deskquant-ai.jpg" width="1440" height="820" loading="lazy" alt="DeskQuant AI, the AI search audit">
+                            <img src="shots/deskquant.jpg" width="1440" height="820" loading="lazy" alt="DeskQuant overview page">
+                        </div>
+                        <div class="tabs" role="tablist" aria-label="DeskQuant screens">
+                            <span class="tab-pill" aria-hidden="true"></span>
+                            <button role="tab" aria-selected="true" data-u="watch.deskquant.online">Watch</button>
+                            <button role="tab" aria-selected="false" data-u="ai.deskquant.online">AI</button>
+                            <button role="tab" aria-selected="false" data-u="deskquant.online">Overview</button>
+                        </div>
                     </div>
                 </div>
             </article>
         </section>
 
         <section class="section wrap" id="pages">
-            <header class="section-head" data-reveal>
-                <h2>Landing pages</h2>
-                <p>Smaller builds where the page is the whole job.</p>
+            <header class="section-head">
+                <h2 data-words>Landing pages</h2>
+                <p data-reveal>Smaller builds where the page is the whole job.</p>
             </header>
             <div class="pair">
-                <article class="mini" data-reveal>
-                    <div class="frame">
-                        <div class="frame-bar"><span class="frame-url">caybutchi.vercel.app</span></div>
-                        <div class="frame-view"><img class="on" src="shots/cay-but-chi.jpg" width="1440" height="820" loading="lazy" alt="Cây Bút Chì bookstore and café landing page"></div>
+                <article class="mini" data-reveal data-spot>
+                    <a class="mini-shot" href="https://caybutchi.vercel.app/en" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true">
+                        <img src="shots/cay-but-chi.jpg" width="1440" height="820" loading="lazy" alt="">
+                    </a>
+                    <div class="mini-body">
+                        <h3>Cây Bút Chì, bookstore and café</h3>
+                        <p>A two-branch bookshop in Da Nang. Brand story, shelves, an interactive drinks menu, directions for each branch, in Vietnamese and English, with a dark mode.</p>
+                        <div class="mini-foot">
+                            <span class="tags"><span>Next.js 15</span><span>React 19</span></span>
+                            <a class="go" href="https://caybutchi.vercel.app/en" target="_blank" rel="noopener">Visit <span aria-hidden="true">↗</span></a>
+                        </div>
                     </div>
-                    <h3>Cây Bút Chì, bookstore and café</h3>
-                    <p>A two-branch bookshop in Da Nang. Brand story, shelves, an interactive drinks menu, directions for each branch, in Vietnamese and English, with a dark mode.</p>
-                    <p class="mono">Next.js 15 · React 19</p>
-                    <a class="go" href="https://caybutchi.vercel.app/en" target="_blank" rel="noopener">Visit <span aria-hidden="true">↗</span></a>
                 </article>
-                <article class="mini mini-low" data-reveal>
-                    <div class="frame">
-                        <div class="frame-bar"><span class="frame-url">mem-squishy.vercel.app</span></div>
-                        <div class="frame-view"><img class="on" src="shots/mem-squishy.jpg" width="1440" height="820" loading="lazy" alt="Mềm, a 3D squishy toy in the browser"></div>
+                <article class="mini mini-low" data-reveal data-spot>
+                    <a class="mini-shot" href="https://mem-squishy.vercel.app" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true">
+                        <img src="shots/mem-squishy.jpg" width="1440" height="820" loading="lazy" alt="">
+                    </a>
+                    <div class="mini-body">
+                        <h3>Mềm, a squishy you can squeeze</h3>
+                        <p>A 3D toy in the browser. Pick a shape and a material, then pull, poke or press it and watch it spring back with soft-body physics.</p>
+                        <div class="mini-foot">
+                            <span class="tags"><span>React Three Fiber</span><span>Three.js</span><span>Vite</span></span>
+                            <a class="go" href="https://mem-squishy.vercel.app" target="_blank" rel="noopener">Try it <span aria-hidden="true">↗</span></a>
+                        </div>
                     </div>
-                    <h3>Mềm, a squishy you can squeeze</h3>
-                    <p>A 3D toy in the browser. Pick a shape and a material, then pull, poke or press it and watch it spring back with soft-body physics.</p>
-                    <p class="mono">React Three Fiber · Three.js · Vite</p>
-                    <a class="go" href="https://mem-squishy.vercel.app" target="_blank" rel="noopener">Try it <span aria-hidden="true">↗</span></a>
                 </article>
             </div>
         </section>
 
         <section class="section wrap" id="client">
-            <header class="section-head" data-reveal>
-                <h2>Client work</h2>
-                <p>Built in teams at Savvycom and Enlab. Open a row for what I did.</p>
+            <header class="section-head">
+                <h2 data-words>Client work</h2>
+                <p data-reveal>Built in teams at Savvycom and Enlab. Open a row for what I did.</p>
             </header>
             <div class="rows" data-reveal>
-                <div class="row">
+                <div class="row" data-spot>
                     <button class="row-head" aria-expanded="false">
+                        <span class="row-no">01</span>
                         <span class="row-name">IMB</span>
                         <span class="row-what">Product platform for beauty clinics and hospitals</span>
                         <span class="row-tag">Savvycom</span>
@@ -170,11 +210,12 @@
                             <li>Media pipeline with FFmpeg and Sharp, queued through Redis.</li>
                             <li>React 18 admin console for hospitals, products and content moderation.</li>
                         </ul>
-                        <p class="mono">NestJS · GraphQL (Apollo Federation) · PostgreSQL · Prisma · Elasticsearch · Kafka · Redis · React 18</p>
+                        <p class="tags"><span>NestJS</span><span>Apollo Federation</span><span>PostgreSQL</span><span>Prisma</span><span>Elasticsearch</span><span>Kafka</span><span>Redis</span><span>React 18</span></p>
                     </div></div>
                 </div>
-                <div class="row">
+                <div class="row" data-spot>
                     <button class="row-head" aria-expanded="false">
+                        <span class="row-no">02</span>
                         <span class="row-name">GGT</span>
                         <span class="row-what">Vehicle marketplace with payments and chat</span>
                         <span class="row-tag">Enlab</span>
@@ -187,11 +228,12 @@
                             <li>Real-time messaging on Socket.IO and Prometheus metrics.</li>
                             <li>Admin console in React 19 with TanStack Router, Query and Table.</li>
                         </ul>
-                        <p class="mono">NestJS · PostgreSQL · TypeORM · Redis · Socket.IO · React 19 · Tailwind 4 · AWS S3 · GitLab CI</p>
+                        <p class="tags"><span>NestJS</span><span>PostgreSQL</span><span>TypeORM</span><span>Redis</span><span>Socket.IO</span><span>React 19</span><span>AWS S3</span><span>GitLab CI</span></p>
                     </div></div>
                 </div>
-                <div class="row">
+                <div class="row" data-spot>
                     <button class="row-head" aria-expanded="false">
+                        <span class="row-no">03</span>
                         <span class="row-name">MEP</span>
                         <span class="row-what">Platform for delivering educational content</span>
                         <span class="row-tag">Microservices</span>
@@ -203,11 +245,12 @@
                             <li>IAM service, with authorization enforced at the Kong gateway.</li>
                             <li>gRPC and RabbitMQ between services, Redis for hot data.</li>
                         </ul>
-                        <p class="mono">NestJS · gRPC · RabbitMQ · Redis · PostgreSQL · Kong</p>
+                        <p class="tags"><span>NestJS</span><span>gRPC</span><span>RabbitMQ</span><span>Redis</span><span>PostgreSQL</span><span>Kong</span></p>
                     </div></div>
                 </div>
-                <div class="row">
+                <div class="row" data-spot>
                     <button class="row-head" aria-expanded="false">
+                        <span class="row-no">04</span>
                         <span class="row-name">Link-in-bio builder</span>
                         <span class="row-what">Quick website builder for creators</span>
                         <span class="row-tag">Full stack</span>
@@ -219,11 +262,12 @@
                             <li>Sign-in with Google and Facebook, password reset, roles.</li>
                             <li>Visitor counting and push notifications from the CMS.</li>
                         </ul>
-                        <p class="mono">NestJS · Angular · PostgreSQL · Firebase · AWS S3, SES, Elastic Beanstalk</p>
+                        <p class="tags"><span>NestJS</span><span>Angular</span><span>PostgreSQL</span><span>Firebase</span><span>AWS S3, SES, Beanstalk</span></p>
                     </div></div>
                 </div>
-                <div class="row">
+                <div class="row" data-spot>
                     <button class="row-head" aria-expanded="false">
+                        <span class="row-no">05</span>
                         <span class="row-name">EGP</span>
                         <span class="row-what">App backend for an R/C hobby store in Hong Kong</span>
                         <span class="row-tag">Backend</span>
@@ -234,32 +278,32 @@
                             <li>Set up the NestJS code base for users, challenges, activities, vehicles and a marketplace.</li>
                             <li>Worked with the web and mobile developers on API integration.</li>
                         </ul>
-                        <p class="mono">NestJS · TypeScript · TypeORM · Redis · PostgreSQL</p>
+                        <p class="tags"><span>NestJS</span><span>TypeScript</span><span>TypeORM</span><span>Redis</span><span>PostgreSQL</span></p>
                     </div></div>
                 </div>
             </div>
         </section>
 
         <section class="section wrap" id="path">
-            <header class="section-head" data-reveal>
-                <h2>Experience</h2>
+            <header class="section-head">
+                <h2 data-words>Experience</h2>
             </header>
-            <ol class="path" data-reveal>
-                <li>
+            <ol class="path">
+                <li data-reveal>
                     <time>05/2024 to now</time>
                     <div>
                         <h3>Full-stack developer, Savvycom Software</h3>
                         <p>GraphQL federation, Kafka and Elasticsearch services, and React admin consoles for medical, beauty and education products.</p>
                     </div>
                 </li>
-                <li>
+                <li data-reveal>
                     <time>05/2022 to 05/2024</time>
                     <div>
                         <h3>Full-stack developer, Enlab Software</h3>
                         <p>Marketplace MVPs: payment webhooks, Socket.IO chat, PostgreSQL schemas and the React front ends on top.</p>
                     </div>
                 </li>
-                <li>
+                <li data-reveal>
                     <time>09/2019 to 06/2023</time>
                     <div>
                         <h3>B.Sc. Information Technology, Da Nang University of Technology</h3>
@@ -268,24 +312,27 @@
                 </li>
             </ol>
 
-            <div class="kit" data-reveal>
-                <div><h3>Backend</h3><p>NestJS, Node.js, .NET 8, REST, GraphQL federation, gRPC, Kafka, RabbitMQ, domain-driven design</p></div>
-                <div><h3>Front end</h3><p>React, Next.js, Angular, TanStack, Tailwind, shadcn/ui, Material UI</p></div>
-                <div><h3>Data</h3><p>PostgreSQL, MySQL, MongoDB, Redis, Elasticsearch, Prisma, TypeORM</p></div>
-                <div><h3>Shipping</h3><p>Docker, Linux, nginx, AWS (S3, SES, Beanstalk), Cloudflare, GitLab CI, GitHub Actions, Jest, Playwright, Cypress</p></div>
+            <div class="kit">
+                <div data-reveal data-spot><h3>Backend</h3><p>NestJS, Node.js, .NET 8, REST, GraphQL federation, gRPC, Kafka, RabbitMQ, domain-driven design</p></div>
+                <div data-reveal data-spot><h3>Front end</h3><p>React, Next.js, Angular, TanStack, Tailwind, shadcn/ui, Material UI</p></div>
+                <div data-reveal data-spot><h3>Data</h3><p>PostgreSQL, MySQL, MongoDB, Redis, Elasticsearch, Prisma, TypeORM</p></div>
+                <div data-reveal data-spot><h3>Shipping</h3><p>Docker, Linux, nginx, AWS, Cloudflare, GitLab CI, GitHub Actions, Jest, Playwright, Cypress</p></div>
             </div>
         </section>
 
-        <section class="contact wrap" id="contact">
-            <h2 data-reveal>Have a backend to build, or a product to ship end to end?</h2>
-            <div class="contact-row" data-reveal>
-                <a class="mail" href="mailto:linhnlh2001@gmail.com">linhnlh2001@gmail.com</a>
-                <button class="btn btn-quiet" id="copy" type="button" data-copy="linhnlh2001@gmail.com">Copy</button>
+        <section class="wrap" id="contact">
+            <div class="contact" data-reveal>
+                <i class="contact-ring" aria-hidden="true"></i>
+                <h2 data-words>Have a backend to build, or a product to ship end to end?</h2>
+                <div class="contact-row">
+                    <a class="mail" href="mailto:linhnlh2001@gmail.com" data-magnet>linhnlh2001@gmail.com</a>
+                    <button class="btn btn-line" id="copy" type="button" data-copy="linhnlh2001@gmail.com">Copy</button>
+                </div>
+                <p class="contact-links">
+                    <a class="go go-light" href="https://github.com/Leon0102" target="_blank" rel="noopener">GitHub <span aria-hidden="true">↗</span></a>
+                    <a class="go go-light" href="CV-NguyenLeHoangLinh.pdf" download>Download CV <span aria-hidden="true">↓</span></a>
+                </p>
             </div>
-            <p class="contact-links" data-reveal>
-                <a class="go" href="https://github.com/Leon0102" target="_blank" rel="noopener">GitHub <span aria-hidden="true">↗</span></a>
-                <a class="go" href="CV-NguyenLeHoangLinh.pdf" download>Download CV <span aria-hidden="true">↓</span></a>
-            </p>
         </section>
     </main>
 
@@ -294,6 +341,6 @@
         <span>2026</span>
     </footer>
 
-    <script src="script.js?v=2" defer></script>
+    <script src="script.js?v=3" defer></script>
 </body>
 </html>
