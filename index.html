@@ -3,647 +3,297 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Nguyen Le Hoang Linh | Full-stack Developer Portfolio</title>
-    <meta name="description" content="Professional portfolio of Nguyen Le Hoang Linh (Leon Nguyen), a Full-stack Developer specializing in microservices, NestJS, React 19, Angular, gRPC, Kafka, and Apollo Federation.">
-    <!-- Google Fonts: Space Grotesk (Tech/Modern) & Inter (Clean body) -->
+    <title>Linh Nguyen, full-stack developer in Da Nang</title>
+    <meta name="description" content="Linh Nguyen (Nguyen Le Hoang Linh) is a full-stack developer in Da Nang, Vietnam. NestJS microservices at work, plus two products built and run alone: Leonia and DeskQuant.">
+    <meta property="og:title" content="Linh Nguyen, full-stack developer in Da Nang">
+    <meta property="og:description" content="NestJS microservices at work, plus two products built and run alone: Leonia and DeskQuant.">
+    <meta property="og:image" content="https://leon0102.github.io/portfolio/shots/leonia.jpg">
+    <meta property="og:type" content="website">
+    <meta name="theme-color" content="#0e1012">
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%230e1012'/%3E%3Cpath d='M10 8v16h12' fill='none' stroke='%23ff7a45' stroke-width='4'/%3E%3C/svg%3E">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
-    <!-- CSS Stylesheet -->
-    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@75..125,400..800&family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css?v=2">
 </head>
-<body class="theme-cyberpunk">
-    <!-- Animated Glowing Background Blobs -->
-    <div class="blob-bg blob-1"></div>
-    <div class="blob-bg blob-2"></div>
-    <div class="blob-bg blob-3"></div>
+<body>
+    <a class="skip" href="#work">Skip to work</a>
 
-    <!-- Navigation Header -->
-    <header class="navbar">
-        <div class="nav-container">
-            <a href="#" class="nav-logo" id="logo">
-                <span class="logo-bracket">&lt;</span>Leon<span class="logo-dot">.</span>N<span class="logo-bracket">/&gt;</span>
-            </a>
-            
-            <nav class="nav-menu" id="navMenu">
-                <a href="#hero" class="nav-link active">Home</a>
-                <a href="#about" class="nav-link">About & Skills</a>
-                <a href="#projects" class="nav-link">Featured Work</a>
-                <a href="#github" class="nav-link">GitHub</a>
-                <a href="#experience" class="nav-link">Experience</a>
-                <a href="#contact" class="nav-link">Contact</a>
+    <header class="top" id="top">
+        <div class="wrap top-row">
+            <a class="top-name" href="#">Linh Nguyen</a>
+            <nav class="top-nav" aria-label="Sections">
+                <a href="#work">Products</a>
+                <a href="#pages">Landing pages</a>
+                <a href="#client">Client work</a>
+                <a href="#path">Experience</a>
             </nav>
-
-            <div class="nav-actions">
-                <button class="theme-toggle-btn" id="themeToggleBtn" aria-label="Customize Theme" title="Customize Theme">
-                    <i data-lucide="palette"></i>
-                </button>
-                <a href="CV-NguyenLeHoangLinh.pdf" target="_blank" download class="btn btn-secondary btn-sm">
-                    <i data-lucide="download" class="btn-icon"></i> Resume
-                </a>
-                <a href="#contact" class="btn btn-primary btn-sm btn-glow">Hire Me</a>
-                <button class="mobile-menu-toggle" id="menuToggle" aria-label="Toggle Menu">
-                    <span class="bar"></span>
-                    <span class="bar"></span>
-                    <span class="bar"></span>
-                </button>
+            <div class="top-actions">
+                <a class="btn btn-quiet" href="CV-NguyenLeHoangLinh.pdf" download>CV</a>
+                <a class="btn" href="#contact">Contact</a>
             </div>
         </div>
     </header>
 
-    <!-- Theme Customizer Sidebar -->
-    <div class="theme-sidebar" id="themeSidebar">
-        <div class="sidebar-header">
-            <h3>Theme Customizer</h3>
-            <button class="close-sidebar-btn" id="closeSidebarBtn">&times;</button>
-        </div>
-        <div class="sidebar-body">
-            <p>Select your preferred aesthetic:</p>
-            <div class="theme-options">
-                <button class="theme-opt-btn active" data-theme="cyberpunk">
-                    <span class="theme-color-preview preview-cyber"></span>
-                    <span class="theme-name">Dark Cyberpunk</span>
-                </button>
-                <button class="theme-opt-btn" data-theme="obsidian">
-                    <span class="theme-color-preview preview-obsidian"></span>
-                    <span class="theme-name">Royal Obsidian</span>
-                </button>
-                <button class="theme-opt-btn" data-theme="emerald">
-                    <span class="theme-color-preview preview-emerald"></span>
-                    <span class="theme-name">Emerald Forest</span>
-                </button>
-                <button class="theme-opt-btn" data-theme="nordic">
-                    <span class="theme-color-preview preview-nordic"></span>
-                    <span class="theme-name">Nordic Light</span>
-                </button>
-            </div>
-        </div>
-    </div>
-    <div class="sidebar-overlay" id="sidebarOverlay"></div>
-
-    <!-- Main Container -->
     <main>
-        <!-- Hero Section -->
-        <section id="hero" class="hero-section">
-            <div class="container hero-grid">
-                <div class="hero-content">
-                    <div class="hero-badge">
-                        <span class="pulse-indicator"></span>
-                        Full-stack Developer @ Savvycom Software
-                    </div>
-                    <h1 class="hero-title">
-                        Nguyen Le Hoang Linh<br>
-                        <span class="gradient-text typing-container"><span id="typed-text"></span><span class="typed-cursor">|</span></span>
-                    </h1>
-                    <p class="hero-subtitle">
-                        I build highly transactional full-stack applications, specializing in <strong>NestJS Microservices</strong>, <strong>GraphQL Federation</strong>, and high-performance frontend interfaces (<strong>React 19 & Angular</strong>).
+        <section class="intro wrap">
+            <h1 class="intro-title" aria-label="I build the backend, then the product that runs on it.">
+                <span class="line"><span>I build the backend,</span></span>
+                <span class="line"><span>then the product</span></span>
+                <span class="line"><span>that runs on <em>it</em>.</span></span>
+            </h1>
+            <div class="intro-body">
+                <p class="intro-lead">
+                    I'm Linh, a full-stack developer in Da Nang, Vietnam. During the week I work on NestJS microservices at Savvycom. On my own time I design, build and run two small products, from the database to the checkout page.
+                </p>
+                <dl class="facts">
+                    <div><dt>Now</dt><dd>Full-stack developer, Savvycom Software</dd></div>
+                    <div><dt>Mostly</dt><dd>NestJS, React, Next.js, PostgreSQL</dd></div>
+                    <div><dt>Speaks</dt><dd>Vietnamese, English</dd></div>
+                </dl>
+            </div>
+        </section>
+
+        <section class="section wrap" id="work">
+            <header class="section-head" data-reveal>
+                <h2>My own products</h2>
+                <p>Both are live. I did the design, the code, the payments and the servers.</p>
+            </header>
+
+            <article class="case" data-reveal>
+                <div class="case-text">
+                    <p class="status"><i></i>Live</p>
+                    <h3>Leonia</h3>
+                    <p class="case-desc">
+                        Three small tools for shops and creators who have no designer: a link-in-bio page that takes VietQR payments, a 5-second promo video maker for Reels and TikTok, and a finder that reads the colors and fonts of any website. In English and Vietnamese.
                     </p>
-                    <div class="hero-buttons">
-                        <a href="#projects" class="btn btn-primary btn-lg btn-glow">
-                            <i data-lucide="eye" class="btn-icon"></i> Featured Work
-                        </a>
-                        <a href="CV-NguyenLeHoangLinh.pdf" target="_blank" download class="btn btn-secondary btn-lg">
-                            <i data-lucide="download" class="btn-icon"></i> Get CV / Resume
-                        </a>
+                    <dl class="specs">
+                        <div><dt>What I built</dt><dd>Hub, three apps, email-code sign-in, a one-time pass paid by bank transfer or card, licenses issued by webhook, an admin page, end-to-end tests in CI.</dd></div>
+                        <div><dt>Stack</dt><dd class="mono">Next.js 16 · React 19 · Vite · Tailwind 4 · Node + SQLite · Docker · nginx · Playwright</dd></div>
+                    </dl>
+                    <a class="go" href="https://leonia.page" target="_blank" rel="noopener">leonia.page <span aria-hidden="true">↗</span></a>
+                </div>
+                <div class="frame" data-frame>
+                    <div class="frame-bar"><span class="frame-url" data-url>leonia.page</span></div>
+                    <div class="frame-view">
+                        <img class="on" src="shots/leonia.jpg" width="1440" height="820" alt="Leonia home page: Make your shop look like a real brand">
+                        <img src="shots/leonia-page.jpg" width="1440" height="820" loading="lazy" alt="Leonia Page, the link-in-bio builder">
+                        <img src="shots/leonia-clip.jpg" width="1440" height="820" loading="lazy" alt="Leonia Clip, the promo video maker">
+                        <img src="shots/leonia-look.jpg" width="1440" height="820" loading="lazy" alt="Leonia Look, the color and font finder">
+                    </div>
+                    <div class="tabs" role="tablist" aria-label="Leonia screens">
+                        <span class="tab-pill" aria-hidden="true"></span>
+                        <button role="tab" aria-selected="true" data-u="leonia.page">Home</button>
+                        <button role="tab" aria-selected="false" data-u="page.leonia.page">Page</button>
+                        <button role="tab" aria-selected="false" data-u="clip.leonia.page">Clip</button>
+                        <button role="tab" aria-selected="false" data-u="look.leonia.page">Look</button>
                     </div>
                 </div>
-                
-                <div class="hero-visual">
-                    <div class="visual-glowing-glow"></div>
-                    <div class="visual-card glass">
-                        <div class="card-header-bar">
-                            <span class="dot red"></span>
-                            <span class="dot yellow"></span>
-                            <span class="dot green"></span>
-                            <span class="file-tab"><i data-lucide="terminal"></i> developer-profile.ts</span>
-                        </div>
-                        <div class="card-code">
-                            <pre><code><span class="keyword">const</span> developer = {
-    name: <span class="string">'Nguyen Le Hoang Linh'</span>,
-    alias: <span class="string">'Leon Nguyen'</span>,
-    education: <span class="string">'Da Nang University Of Technology'</span>,
-    GPA: <span class="number">3.52</span>,
-    expertise: [
-        <span class="string">'Microservices'</span>, <span class="string">'NestJS'</span>, <span class="string">'React'</span>,
-        <span class="string">'Angular'</span>, <span class="string">'Kafka'</span>, <span class="string">'GraphQL'</span>,
-        <span class="string">'gRPC'</span>, <span class="string">'PostgreSQL'</span>, <span class="string">'.Net 8'</span>
-    ],
-    motto: <span class="string">'100% strength and intellect to learn and build'</span>
-};
+            </article>
 
-<span class="comment">// Deploying architectural systems...</span>
-<span class="keyword">await</span> developer.architectPlatform({
-    messaging: <span class="string">'Kafka & RabbitMQ'</span>,
-    dataConsistency: <span class="string">'TypeORM & Prisma'</span>,
-    containerization: <span class="string">'Docker'</span>
-});</code></pre>
-                        </div>
+            <article class="case case-flip" data-reveal>
+                <div class="case-text">
+                    <p class="status status-warn"><i></i>Live, being reworked</p>
+                    <h3>DeskQuant</h3>
+                    <p class="case-desc">
+                        Two tools for SaaS teams. Watch checks competitor pricing pages on a schedule and sends only the lines that changed. AI audits how a site shows up in AI search and writes the fixes.
+                    </p>
+                    <dl class="specs">
+                        <div><dt>What I built</dt><dd>A NestJS API with scheduled crawls and page diffing, a Next.js front end served on three subdomains, plans and billing, a help chat that answers from the docs, backups and uptime checks.</dd></div>
+                        <div><dt>Stack</dt><dd class="mono">NestJS 12 · Next.js 16 · PostgreSQL 16 · Python · Docker · nginx · Cloudflare</dd></div>
+                    </dl>
+                    <a class="go" href="https://deskquant.online" target="_blank" rel="noopener">deskquant.online <span aria-hidden="true">↗</span></a>
+                </div>
+                <div class="frame" data-frame>
+                    <div class="frame-bar"><span class="frame-url" data-url>watch.deskquant.online</span></div>
+                    <div class="frame-view">
+                        <img class="on" src="shots/deskquant-watch.jpg" width="1440" height="820" loading="lazy" alt="DeskQuant Watch: get told when a competitor changes their pricing page">
+                        <img src="shots/deskquant-ai.jpg" width="1440" height="820" loading="lazy" alt="DeskQuant AI, the AI search audit">
+                        <img src="shots/deskquant.jpg" width="1440" height="820" loading="lazy" alt="DeskQuant overview page">
+                    </div>
+                    <div class="tabs" role="tablist" aria-label="DeskQuant screens">
+                        <span class="tab-pill" aria-hidden="true"></span>
+                        <button role="tab" aria-selected="true" data-u="watch.deskquant.online">Watch</button>
+                        <button role="tab" aria-selected="false" data-u="ai.deskquant.online">AI</button>
+                        <button role="tab" aria-selected="false" data-u="deskquant.online">Overview</button>
                     </div>
                 </div>
-            </div>
-            
-            <a href="#about" class="scroll-down-indicator" aria-label="Scroll Down">
-                <i data-lucide="chevron-down"></i>
-            </a>
+            </article>
         </section>
 
-        <!-- About & Tech Stack Section -->
-        <section id="about" class="about-section section-padding">
-            <div class="container">
-                <div class="section-header text-center">
-                    <span class="section-tag">Overview</span>
-                    <h2 class="section-title">About Me & Skills</h2>
-                    <div class="section-divider"></div>
-                </div>
-
-                <div class="about-grid">
-                    <div class="about-info glass">
-                        <h3 class="about-heading">Passionate Backend & Full-stack Engineer</h3>
-                        <p>
-                            Hi, I'm <strong>Linh (Leon Nguyen)</strong>, a dedicated Web Developer based in **Da Nang, Vietnam**. I specialize in creating advanced backend ecosystems and connecting them to robust, responsive client dashboards.
-                        </p>
-                        <p>
-                            Holding an IT Bachelor's Degree from **Da Nang University Of Technology** (GPA: <strong>3.52</strong>), I possess a solid academic framework and apply it to complex production requirements, such as **Domain-Driven Design (DDD)**, **Apollo GraphQL Federation**, and **event-driven microservices** with Kafka/RabbitMQ.
-                        </p>
-                        <p>
-                            Fluent in both **English** and **Vietnamese**, I have a proactive learning mindset, comfortable working in Git/GitLab team environments, and presenting software systems confidently.
-                        </p>
-                        
-                        <div class="info-counters">
-                            <div class="counter-item">
-                                <div class="counter-num">Node.js</div>
-                                <div class="counter-lbl">NestJS & Express</div>
-                            </div>
-                            <div class="counter-item">
-                                <div class="counter-num">React/Angular</div>
-                                <div class="counter-lbl">Frontend SDKs</div>
-                            </div>
-                            <div class="counter-item">
-                                <div class="counter-num">Microservices</div>
-                                <div class="counter-lbl">gRPC, Kafka, Kong</div>
-                            </div>
-                        </div>
+        <section class="section wrap" id="pages">
+            <header class="section-head" data-reveal>
+                <h2>Landing pages</h2>
+                <p>Smaller builds where the page is the whole job.</p>
+            </header>
+            <div class="pair">
+                <article class="mini" data-reveal>
+                    <div class="frame">
+                        <div class="frame-bar"><span class="frame-url">caybutchi.vercel.app</span></div>
+                        <div class="frame-view"><img class="on" src="shots/cay-but-chi.jpg" width="1440" height="820" loading="lazy" alt="Cây Bút Chì bookstore and café landing page"></div>
                     </div>
-
-                    <div class="about-skills">
-                        <h3 class="skills-heading">Technical Toolkit</h3>
-                        <div class="skills-categories">
-                            <!-- Category: Backend -->
-                            <div class="skills-cat-card glass">
-                                <h4><i data-lucide="server" class="cat-icon"></i> Backend & Architecture</h4>
-                                <div class="skills-badges">
-                                    <span class="badge">NestJS</span>
-                                    <span class="badge">Node.js</span>
-                                    <span class="badge">.Net 8</span>
-                                    <span class="badge">gRPC Gateway</span>
-                                    <span class="badge">Kafka Event Broker</span>
-                                    <span class="badge">RabbitMQ Message Queue</span>
-                                    <span class="badge">Apollo Federation GraphQL</span>
-                                    <span class="badge">REST APIs</span>
-                                    <span class="badge">DDD (Domain-Driven Design)</span>
-                                </div>
-                            </div>
-
-                            <!-- Category: Frontend -->
-                            <div class="skills-cat-card glass">
-                                <h4><i data-lucide="layout" class="cat-icon"></i> Frontend & UI</h4>
-                                <div class="skills-badges">
-                                    <span class="badge">React 18 & 19</span>
-                                    <span class="badge">Angular</span>
-                                    <span class="badge">Vite & Turbo</span>
-                                    <span class="badge">TanStack (Router/Query/Table)</span>
-                                    <span class="badge">Shadcn UI / Radix</span>
-                                    <span class="badge">Tailwind CSS v4</span>
-                                    <span class="badge">Material UI</span>
-                                    <span class="badge">Bootstrap</span>
-                                </div>
-                            </div>
-
-                            <!-- Category: Databases -->
-                            <div class="skills-cat-card glass">
-                                <h4><i data-lucide="database" class="cat-icon"></i> Data Persistence</h4>
-                                <div class="skills-badges">
-                                    <span class="badge">PostgreSQL</span>
-                                    <span class="badge">MongoDB</span>
-                                    <span class="badge">MySQL</span>
-                                    <span class="badge">Prisma ORM</span>
-                                    <span class="badge">TypeORM</span>
-                                    <span class="badge">Redis Caching & Job Queues</span>
-                                    <span class="badge">Elasticsearch</span>
-                                </div>
-                            </div>
-
-                            <!-- Category: DevOps & Infrastructure -->
-                            <div class="skills-cat-card glass">
-                                <h4><i data-lucide="cpu" class="cat-icon"></i> DevOps, Clouds & Tools</h4>
-                                <div class="skills-badges">
-                                    <span class="badge">AWS (S3, SES, Beanstalk)</span>
-                                    <span class="badge">Docker</span>
-                                    <span class="badge">Kong API Gateway</span>
-                                    <span class="badge">GitLab CI/CD</span>
-                                    <span class="badge">Jest & Cypress</span>
-                                    <span class="badge">FFmpeg / Sharp</span>
-                                    <span class="badge">Linux Environment</span>
-                                    <span class="badge">Photoshop / Figma</span>
-                                </div>
-                            </div>
-                        </div>
+                    <h3>Cây Bút Chì, bookstore and café</h3>
+                    <p>A two-branch bookshop in Da Nang. Brand story, shelves, an interactive drinks menu, directions for each branch, in Vietnamese and English, with a dark mode.</p>
+                    <p class="mono">Next.js 15 · React 19</p>
+                    <a class="go" href="https://caybutchi.vercel.app/en" target="_blank" rel="noopener">Visit <span aria-hidden="true">↗</span></a>
+                </article>
+                <article class="mini mini-low" data-reveal>
+                    <div class="frame">
+                        <div class="frame-bar"><span class="frame-url">mem-squishy.vercel.app</span></div>
+                        <div class="frame-view"><img class="on" src="shots/mem-squishy.jpg" width="1440" height="820" loading="lazy" alt="Mềm, a 3D squishy toy in the browser"></div>
                     </div>
-                </div>
+                    <h3>Mềm, a squishy you can squeeze</h3>
+                    <p>A 3D toy in the browser. Pick a shape and a material, then pull, poke or press it and watch it spring back with soft-body physics.</p>
+                    <p class="mono">React Three Fiber · Three.js · Vite</p>
+                    <a class="go" href="https://mem-squishy.vercel.app" target="_blank" rel="noopener">Try it <span aria-hidden="true">↗</span></a>
+                </article>
             </div>
         </section>
 
-        <!-- Featured Projects Showcase Section -->
-        <section id="projects" class="project-section section-padding">
-            <div class="container">
-                <div class="section-header text-center">
-                    <span class="section-tag">Portfolio</span>
-                    <h2 class="section-title">Featured Enterprise Projects</h2>
-                    <p class="section-desc-sub" style="max-width: 600px; margin: 0 auto; color: var(--text-secondary);">Here are the core software architectures I have designed and engineered across various companies, from scalable microservices to transaction ledgers.</p>
-                    <div class="section-divider"></div>
-                </div>
-
-                <!-- Showcase 1: IMB Platform (Savvycom Software) -->
-                <div class="project-showcase glass" style="margin-bottom: 4rem;">
-                    <div class="project-visual">
-                        <div class="project-visual-overlay"></div>
-                        <div class="project-tech-ribbon">
-                            <span>NestJS</span>
-                            <span>React 18</span>
-                            <span>GraphQL</span>
-                            <span>Elasticsearch</span>
-                            <span>Kafka</span>
-                        </div>
-                        <div class="project-graphic">
-                            <div class="server-rack">
-                                <div class="rack-row active"><span class="led"></span><span class="text">APOLLO FEDERATION GATEWAY</span></div>
-                                <div class="rack-row active"><span class="led green"></span><span class="text">IAM MICROSERVICE (gRPC)</span></div>
-                                <div class="rack-row active"><span class="led green"></span><span class="text">KAFKA EVENT BROKER (Active)</span></div>
-                                <div class="rack-row"><span class="led"></span><span class="text">ELASTICSEARCH ENGINE</span></div>
-                            </div>
-                            <div class="chat-bubble-graphic bubble-1" style="background-color: #2563eb; color: #fff;">
-                                <i data-lucide="layers" style="color: #fff;"></i> GraphQL Federated
-                            </div>
-                            <div class="chat-bubble-graphic bubble-2" style="background-color: #10b981; color: #fff;">
-                                <i data-lucide="activity" style="color: #fff;"></i> Media FFmpeg Active
-                            </div>
-                        </div>
-                    </div>
-
-                    <div class="project-details">
-                        <h3 class="project-name">IMB Beauty & Medical Platform <span class="badge-status">Savvycom</span></h3>
-                        <p class="project-desc">
-                            A federated, microservices-based product platform designed for the beauty and medical industry. The system supports complex identity access management, product catalogs, and automated content moderation.
-                        </p>
-                        
-                        <div class="project-features">
-                            <div class="feature-tab-content glass">
-                                <h5>Apollo Federated Architecture</h5>
-                                <p>Designed and built a federated GraphQL API composed of multiple NestJS microservices (IAM, Content, Media, Search) connected via an Apollo Gateway.</p>
-                                <ul style="list-style: none; display: flex; flex-direction: column; gap: 0.5rem; margin-top: 1rem;">
-                                    <li><i data-lucide="check" class="bullet-icon"></i> **Event-Driven Communication**: Integrated Kafka for asynchronous, low-latency communication between services.</li>
-                                    <li><i data-lucide="check" class="bullet-icon"></i> **High-Performance Search**: Built a specialized search microservice using Elasticsearch for lightning-fast catalog querying.</li>
-                                    <li><i data-lucide="check" class="bullet-icon"></i> **Media Processing**: Integrated FFmpeg and Sharp for dynamic video transcoding and image processing queues in Redis.</li>
-                                    <li><i data-lucide="check" class="bullet-icon"></i> **Admin Console**: Engineered a premium dashboard with React 18, Radix UI (Shadcn), TanStack Query, and Apollo Client.</li>
-                                </ul>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- Showcase 2: GGT Platform (Enlab Software) -->
-                <div class="project-showcase glass">
-                    <div class="project-visual">
-                        <div class="project-visual-overlay"></div>
-                        <div class="project-tech-ribbon">
-                            <span>NestJS</span>
-                            <span>React 19</span>
-                            <span>Socket.IO</span>
-                            <span>Omise Pay</span>
-                            <span>AWS S3</span>
-                        </div>
-                        <div class="project-graphic">
-                            <div class="server-rack">
-                                <div class="rack-row active"><span class="led"></span><span class="text">GGT BACKEND API : NestJS</span></div>
-                                <div class="rack-row active"><span class="led"></span><span class="text">SOCKET.IO MESSAGING SERVER</span></div>
-                                <div class="rack-row"><span class="led green"></span><span class="text">REDIS CACHE (0ms latency)</span></div>
-                                <div class="rack-row active"><span class="led"></span><span class="text">OMISE TRANSACTION GATEWAY</span></div>
-                            </div>
-                            <div class="chat-bubble-graphic bubble-1">
-                                <i data-lucide="message-square"></i> Real-time Chat
-                            </div>
-                            <div class="chat-bubble-graphic bubble-2">
-                                <i data-lucide="credit-card"></i> Pay Webhook OK
-                            </div>
-                        </div>
-                    </div>
-
-                    <div class="project-details">
-                        <h3 class="project-name">GGT Operations & Marketplace <span class="badge-status">Enlab</span></h3>
-                        <p class="project-desc">
-                            A highly transactional full-stack marketplace and vehicle operations platform featuring real-time communication modules, secure financial ledgers, and compliant user KYC onboarding.
-                        </p>
-                        
-                        <div class="project-features">
-                            <div class="feature-tab-content glass">
-                                <h5>Relational Ledgers & Real-Time Engines</h5>
-                                <p>Architected backend REST APIs using NestJS and CQRS patterns, coupled with an advanced React 19 administration panel.</p>
-                                <ul style="list-style: none; display: flex; flex-direction: column; gap: 0.5rem; margin-top: 1rem;">
-                                    <li><i data-lucide="check" class="bullet-icon"></i> **Low-latency Chat**: Built a customized WebSocket gateway (Socket.IO) with user presence tracking and status state machines.</li>
-                                    <li><i data-lucide="check" class="bullet-icon"></i> **OMISE Payment Integration**: Engineered a secure ledger checkout funnel handling webhooks, refunds, and voucher rule validations.</li>
-                                    <li><i data-lucide="check" class="bullet-icon"></i> **TypeORM & PostgreSQL**: Created optimized relational schemas, decoupling high-frequency writes and applying Redis query caching.</li>
-                                    <li><i data-lucide="check" class="bullet-icon"></i> **Vite & React 19 Frontend**: Developed a lightweight dashboard using TanStack Router/Query, Zustand, and Tailwind CSS v4.</li>
-                                </ul>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- Secondary Projects Grid -->
-                <div class="section-header text-center" style="margin-top: 6rem; margin-bottom: 2rem;">
-                    <h3 class="section-title" style="font-size: 1.75rem;">Other Core Projects</h3>
-                    <div class="section-divider" style="width: 40px; margin: 1rem auto;"></div>
-                </div>
-                
-                <div class="repos-grid">
-                    <!-- Secondary Project: MEP -->
-                    <div class="repo-card glass" style="height: 250px;">
-                        <div>
-                            <div class="repo-header">
-                                <span class="repo-name">MEP Educational Platform</span>
-                                <i data-lucide="graduation-cap" class="repo-icon-git"></i>
-                            </div>
-                            <p class="repo-description">A modern and accessible platform for delivering educational content. Features Domain-Driven Design (DDD), Kong API Gateway authorization, and strict microservices communication.</p>
-                        </div>
-                        <div class="repo-footer">
-                            <span class="repo-lang"><span class="lang-dot" style="background-color: #3178c6"></span> NestJS, gRPC, RabbitMQ</span>
-                            <span class="badge" style="font-size: 0.7rem; padding: 0.1rem 0.5rem;">Microservices</span>
-                        </div>
-                    </div>
-
-                    <!-- Secondary Project: Bio Link Builder -->
-                    <div class="repo-card glass" style="height: 250px;">
-                        <div>
-                            <div class="repo-header">
-                                <span class="repo-name">Bio Link Builder CMS</span>
-                                <i data-lucide="link" class="repo-icon-git"></i>
-                            </div>
-                            <p class="repo-description">A quick website builder designed to level up your link in bio. Allows users to showcase portfolios, integrate Facebook/Google Auth, track dynamic visitor analytics, and receive push notifications.</p>
-                        </div>
-                        <div class="repo-footer">
-                            <span class="repo-lang"><span class="lang-dot" style="background-color: #f1e05a"></span> NestJS, Angular, AWS Beanstalk</span>
-                            <span class="badge" style="font-size: 0.7rem; padding: 0.1rem 0.5rem;">Fullstack</span>
-                        </div>
-                    </div>
-
-                    <!-- Secondary Project: EGP RC Hobby App -->
-                    <div class="repo-card glass" style="height: 250px;">
-                        <div>
-                            <div class="repo-header">
-                                <span class="repo-name">EGP Hobby Store Backend</span>
-                                <i data-lucide="toy-brick" class="repo-icon-git"></i>
-                            </div>
-                            <p class="repo-description">The backend engine for a premium R/C hobby store in Hong Kong. Manages users, challenges, activities, and vehicle history to gamify standard driving sessions.</p>
-                        </div>
-                        <div class="repo-footer">
-                            <span class="repo-lang"><span class="lang-dot" style="background-color: #3178c6"></span> NestJS, TypeORM, Redis</span>
-                            <span class="badge" style="font-size: 0.7rem; padding: 0.1rem 0.5rem;">API Core</span>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <!-- Live GitHub Showcase Section -->
-        <section id="github" class="github-section section-padding">
-            <div class="container">
-                <div class="section-header text-center">
-                    <span class="section-tag">Open Source</span>
-                    <h2 class="section-title">Live GitHub Integration</h2>
-                    <p class="section-desc-sub">Fetches and displays active repositories in real-time. Type in any GitHub username to load projects!</p>
-                    <div class="section-divider"></div>
-                </div>
-
-                <!-- GitHub Fetch Controller -->
-                <div class="github-search-container glass">
-                    <div class="search-input-wrapper">
-                        <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="search-icon"><path d="M9 19c-5 1.5-5-2.5-7-2m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></svg>
-                        <input type="text" id="github-username-input" value="Leon0102" placeholder="Enter GitHub username..." aria-label="GitHub Username">
-                    </div>
-                    <button class="btn btn-primary btn-glow" id="fetch-repos-btn">
-                        <i data-lucide="refresh-cw" class="btn-icon animate-spin-hover"></i> Fetch Repositories
+        <section class="section wrap" id="client">
+            <header class="section-head" data-reveal>
+                <h2>Client work</h2>
+                <p>Built in teams at Savvycom and Enlab. Open a row for what I did.</p>
+            </header>
+            <div class="rows" data-reveal>
+                <div class="row">
+                    <button class="row-head" aria-expanded="false">
+                        <span class="row-name">IMB</span>
+                        <span class="row-what">Product platform for beauty clinics and hospitals</span>
+                        <span class="row-tag">Savvycom</span>
+                        <span class="row-plus" aria-hidden="true"></span>
                     </button>
+                    <div class="row-body"><div>
+                        <ul>
+                            <li>Federated GraphQL API: an Apollo gateway in front of NestJS services for identity, content, media and search.</li>
+                            <li>Search service on Elasticsearch, with Kafka events between services.</li>
+                            <li>Media pipeline with FFmpeg and Sharp, queued through Redis.</li>
+                            <li>React 18 admin console for hospitals, products and content moderation.</li>
+                        </ul>
+                        <p class="mono">NestJS · GraphQL (Apollo Federation) · PostgreSQL · Prisma · Elasticsearch · Kafka · Redis · React 18</p>
+                    </div></div>
                 </div>
-
-                <div class="github-profile-card glass hide" id="github-profile-info">
-                    <img id="github-avatar" src="" alt="Avatar">
-                    <div class="profile-meta">
-                        <h4 id="github-name">Nguyen Le Hoang Linh</h4>
-                        <p id="github-bio">Full-stack Developer working with NestJS and React.</p>
-                        <div class="profile-stats">
-                            <span><strong id="github-public-repos">0</strong> Public Repos</span>
-                            <span><strong id="github-followers">0</strong> Followers</span>
-                            <span><i data-lucide="map-pin"></i> <span id="github-location">Da Nang, Vietnam</span></span>
-                        </div>
-                    </div>
-                    <a id="github-profile-link" href="https://github.com/Leon0102" target="_blank" rel="noopener noreferrer" class="btn btn-secondary btn-sm">
-                        <i data-lucide="external-link"></i> GitHub Profile
-                    </a>
+                <div class="row">
+                    <button class="row-head" aria-expanded="false">
+                        <span class="row-name">GGT</span>
+                        <span class="row-what">Vehicle marketplace with payments and chat</span>
+                        <span class="row-tag">Enlab</span>
+                        <span class="row-plus" aria-hidden="true"></span>
+                    </button>
+                    <div class="row-body"><div>
+                        <ul>
+                            <li>Modular REST API in NestJS with CQRS: auth, KYC, payments and chat.</li>
+                            <li>Omise checkout with webhooks, plus Twilio and Firebase notifications.</li>
+                            <li>Real-time messaging on Socket.IO and Prometheus metrics.</li>
+                            <li>Admin console in React 19 with TanStack Router, Query and Table.</li>
+                        </ul>
+                        <p class="mono">NestJS · PostgreSQL · TypeORM · Redis · Socket.IO · React 19 · Tailwind 4 · AWS S3 · GitLab CI</p>
+                    </div></div>
                 </div>
-
-                <!-- Repos Grid -->
-                <div class="repos-grid" id="repos-grid">
-                    <!-- Skeleton loaders will be dynamically placed here by JS -->
-                    <div class="skeleton-card glass">
-                        <div class="skeleton skeleton-title"></div>
-                        <div class="skeleton skeleton-desc"></div>
-                        <div class="skeleton skeleton-desc short"></div>
-                        <div class="skeleton-meta">
-                            <div class="skeleton skeleton-circle"></div>
-                            <div class="skeleton skeleton-badge"></div>
-                        </div>
-                    </div>
-                    <div class="skeleton-card glass">
-                        <div class="skeleton skeleton-title"></div>
-                        <div class="skeleton skeleton-desc"></div>
-                        <div class="skeleton skeleton-desc short"></div>
-                        <div class="skeleton-meta">
-                            <div class="skeleton skeleton-circle"></div>
-                            <div class="skeleton skeleton-badge"></div>
-                        </div>
-                    </div>
-                    <div class="skeleton-card glass">
-                        <div class="skeleton skeleton-title"></div>
-                        <div class="skeleton skeleton-desc"></div>
-                        <div class="skeleton skeleton-desc short"></div>
-                        <div class="skeleton-meta">
-                            <div class="skeleton skeleton-circle"></div>
-                            <div class="skeleton skeleton-badge"></div>
-                        </div>
-                    </div>
+                <div class="row">
+                    <button class="row-head" aria-expanded="false">
+                        <span class="row-name">MEP</span>
+                        <span class="row-what">Platform for delivering educational content</span>
+                        <span class="row-tag">Microservices</span>
+                        <span class="row-plus" aria-hidden="true"></span>
+                    </button>
+                    <div class="row-body"><div>
+                        <ul>
+                            <li>Domain-driven design across services in a Turbo monorepo.</li>
+                            <li>IAM service, with authorization enforced at the Kong gateway.</li>
+                            <li>gRPC and RabbitMQ between services, Redis for hot data.</li>
+                        </ul>
+                        <p class="mono">NestJS · gRPC · RabbitMQ · Redis · PostgreSQL · Kong</p>
+                    </div></div>
                 </div>
-            </div>
-        </section>
-
-        <!-- Experience / Career Timeline Section -->
-        <section id="experience" class="timeline-section section-padding">
-            <div class="container">
-                <div class="section-header text-center">
-                    <span class="section-tag">Journey</span>
-                    <h2 class="section-title">Professional Journey</h2>
-                    <div class="section-divider"></div>
+                <div class="row">
+                    <button class="row-head" aria-expanded="false">
+                        <span class="row-name">Link-in-bio builder</span>
+                        <span class="row-what">Quick website builder for creators</span>
+                        <span class="row-tag">Full stack</span>
+                        <span class="row-plus" aria-hidden="true"></span>
+                    </button>
+                    <div class="row-body"><div>
+                        <ul>
+                            <li>CMS API and its Angular interface.</li>
+                            <li>Sign-in with Google and Facebook, password reset, roles.</li>
+                            <li>Visitor counting and push notifications from the CMS.</li>
+                        </ul>
+                        <p class="mono">NestJS · Angular · PostgreSQL · Firebase · AWS S3, SES, Elastic Beanstalk</p>
+                    </div></div>
                 </div>
-
-                <div class="timeline">
-                    <!-- Timeline Item 1: Savvycom Software -->
-                    <div class="timeline-item left">
-                        <div class="timeline-dot"></div>
-                        <div class="timeline-content glass">
-                            <div class="timeline-date">05/2024 - Present</div>
-                            <h4 class="timeline-role">Full-stack Developer</h4>
-                            <h5 class="timeline-company">Savvycom Software</h5>
-                            <p>Architected federated GraphQL microservices (apollo federation gateway), managed IAM gateway policies via Kong, structured Elasticsearch search engines, and engineered gRPC and RabbitMQ services for the medical, beauty, and education industries.</p>
-                            <div class="timeline-badges">
-                                <span class="badge">NestJS</span>
-                                <span class="badge">React 18</span>
-                                <span class="badge">GraphQL</span>
-                                <span class="badge">Kafka</span>
-                                <span class="badge">gRPC</span>
-                                <span class="badge">Elasticsearch</span>
-                            </div>
-                        </div>
-                    </div>
-
-                    <!-- Timeline Item 2: Enlab Software -->
-                    <div class="timeline-item right">
-                        <div class="timeline-dot"></div>
-                        <div class="timeline-content glass">
-                            <div class="timeline-date">05/2022 - 05/2024</div>
-                            <h4 class="timeline-role">Full-stack Developer</h4>
-                            <h5 class="timeline-company">Enlab Software</h5>
-                            <p>Developed core marketplace product MVPs, integrated secure checkouts with Omise Payment webhooks, set up real-time bidirectional Socket.io chat adapters, and optimized PostgreSQL transactions with Redis caching rules.</p>
-                            <div class="timeline-badges">
-                                <span class="badge">NestJS</span>
-                                <span class="badge">React 19</span>
-                                <span class="badge">PostgreSQL</span>
-                                <span class="badge">Socket.io</span>
-                                <span class="badge">TypeORM</span>
-                                <span class="badge">AWS S3</span>
-                            </div>
-                        </div>
-                    </div>
-
-                    <!-- Timeline Item 3: Da Nang University of Technology -->
-                    <div class="timeline-item left">
-                        <div class="timeline-dot"></div>
-                        <div class="timeline-content glass">
-                            <div class="timeline-date">09/2019 - 06/2023</div>
-                            <h4 class="timeline-role">Bachelor of Information Technology</h4>
-                            <h5 class="timeline-company">Da Nang University of Technology</h5>
-                            <p>Completed intensive training in computer science, software engineering patterns, databases, and network architectures. Graduated with an outstanding **GPA of 3.52**.</p>
-                            <div class="timeline-badges">
-                                <span class="badge">Computer Science</span>
-                                <span class="badge">Algorithms</span>
-                                <span class="badge">Databases</span>
-                                <span class="badge">Software Design</span>
-                            </div>
-                        </div>
-                    </div>
+                <div class="row">
+                    <button class="row-head" aria-expanded="false">
+                        <span class="row-name">EGP</span>
+                        <span class="row-what">App backend for an R/C hobby store in Hong Kong</span>
+                        <span class="row-tag">Backend</span>
+                        <span class="row-plus" aria-hidden="true"></span>
+                    </button>
+                    <div class="row-body"><div>
+                        <ul>
+                            <li>Set up the NestJS code base for users, challenges, activities, vehicles and a marketplace.</li>
+                            <li>Worked with the web and mobile developers on API integration.</li>
+                        </ul>
+                        <p class="mono">NestJS · TypeScript · TypeORM · Redis · PostgreSQL</p>
+                    </div></div>
                 </div>
             </div>
         </section>
 
-        <!-- Contact Section -->
-        <section id="contact" class="contact-section section-padding">
-            <div class="container">
-                <div class="section-header text-center">
-                    <span class="section-tag">Get In Touch</span>
-                    <h2 class="section-title">Let's Connect</h2>
-                    <div class="section-divider"></div>
-                </div>
-
-                <div class="contact-grid">
-                    <div class="contact-card glass">
-                        <h3>Let's collaborate on your next system</h3>
-                        <p>I am open to full-time technical opportunities, consulting, and building scalable cloud-native microservices from the ground up.</p>
-                        
-                        <div class="contact-details-list">
-                            <a href="mailto:linhnlh2001@gmail.com" class="contact-detail-item">
-                                <i data-lucide="mail"></i>
-                                <div>
-                                    <h5>Email</h5>
-                                    <span>linhnlh2001@gmail.com</span>
-                                </div>
-                            </a>
-                            <a href="tel:0945760029" class="contact-detail-item">
-                                <i data-lucide="phone"></i>
-                                <div>
-                                    <h5>Phone</h5>
-                                    <span>0945760029</span>
-                                </div>
-                            </a>
-                            <div class="contact-detail-item">
-                                <i data-lucide="map-pin"></i>
-                                <div>
-                                    <h5>Location</h5>
-                                    <span>K257A/27 Truong Chinh, Da Nang, Viet Nam</span>
-                                </div>
-                            </div>
-                        </div>
+        <section class="section wrap" id="path">
+            <header class="section-head" data-reveal>
+                <h2>Experience</h2>
+            </header>
+            <ol class="path" data-reveal>
+                <li>
+                    <time>05/2024 to now</time>
+                    <div>
+                        <h3>Full-stack developer, Savvycom Software</h3>
+                        <p>GraphQL federation, Kafka and Elasticsearch services, and React admin consoles for medical, beauty and education products.</p>
                     </div>
-
-                    <div class="contact-form-container glass">
-                        <form id="contact-form" class="contact-form">
-                            <div class="form-group">
-                                <input type="text" id="form-name" required placeholder=" " aria-label="Your Name">
-                                <label for="form-name">Your Name</label>
-                            </div>
-                            <div class="form-group">
-                                <input type="email" id="form-email" required placeholder=" " aria-label="Your Email">
-                                <label for="form-email">Your Email</label>
-                            </div>
-                            <div class="form-group">
-                                <textarea id="form-message" rows="5" required placeholder=" " aria-label="Your Message"></textarea>
-                                <label for="form-message">Your Message</label>
-                            </div>
-                            
-                            <button type="submit" class="btn btn-primary btn-block btn-glow" id="submit-btn">
-                                <span id="btn-text">Send Message</span>
-                                <i data-lucide="send" id="btn-icon-send"></i>
-                            </button>
-                        </form>
-                        
-                        <!-- Success Popup -->
-                        <div class="form-success-alert hide" id="form-success-alert">
-                            <i data-lucide="check-circle" class="success-icon animate-bounce"></i>
-                            <h4>Message Sent Successfully!</h4>
-                            <p>Thank you for reaching out. Linh will reply to your email shortly.</p>
-                            <button class="btn btn-secondary btn-sm" id="close-alert-btn">Close</button>
-                        </div>
+                </li>
+                <li>
+                    <time>05/2022 to 05/2024</time>
+                    <div>
+                        <h3>Full-stack developer, Enlab Software</h3>
+                        <p>Marketplace MVPs: payment webhooks, Socket.IO chat, PostgreSQL schemas and the React front ends on top.</p>
                     </div>
-                </div>
+                </li>
+                <li>
+                    <time>09/2019 to 06/2023</time>
+                    <div>
+                        <h3>B.Sc. Information Technology, Da Nang University of Technology</h3>
+                        <p>GPA 3.52.</p>
+                    </div>
+                </li>
+            </ol>
+
+            <div class="kit" data-reveal>
+                <div><h3>Backend</h3><p>NestJS, Node.js, .NET 8, REST, GraphQL federation, gRPC, Kafka, RabbitMQ, domain-driven design</p></div>
+                <div><h3>Front end</h3><p>React, Next.js, Angular, TanStack, Tailwind, shadcn/ui, Material UI</p></div>
+                <div><h3>Data</h3><p>PostgreSQL, MySQL, MongoDB, Redis, Elasticsearch, Prisma, TypeORM</p></div>
+                <div><h3>Shipping</h3><p>Docker, Linux, nginx, AWS (S3, SES, Beanstalk), Cloudflare, GitLab CI, GitHub Actions, Jest, Playwright, Cypress</p></div>
             </div>
+        </section>
+
+        <section class="contact wrap" id="contact">
+            <h2 data-reveal>Have a backend to build, or a product to ship end to end?</h2>
+            <div class="contact-row" data-reveal>
+                <a class="mail" href="mailto:linhnlh2001@gmail.com">linhnlh2001@gmail.com</a>
+                <button class="btn btn-quiet" id="copy" type="button" data-copy="linhnlh2001@gmail.com">Copy</button>
+            </div>
+            <p class="contact-links" data-reveal>
+                <a class="go" href="https://github.com/Leon0102" target="_blank" rel="noopener">GitHub <span aria-hidden="true">↗</span></a>
+                <a class="go" href="CV-NguyenLeHoangLinh.pdf" download>Download CV <span aria-hidden="true">↓</span></a>
+            </p>
         </section>
     </main>
 
-    <!-- Footer -->
-    <footer class="footer">
-        <div class="container footer-content">
-            <p>&copy; 2026 Nguyen Le Hoang Linh. All rights reserved.</p>
-            <div class="footer-socials">
-                <a href="https://github.com/Leon0102" target="_blank" rel="noopener noreferrer" title="GitHub">
-                    <i>
-                        <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-github"><path d="M9 19c-5 1.5-5-2.5-7-2m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></svg>
-                    </i>
-                </a>
-                <a href="mailto:linhnlh2001@gmail.com" title="Email"><i data-lucide="mail"></i></a>
-            </div>
-        </div>
+    <footer class="foot wrap">
+        <span>Nguyen Le Hoang Linh, Da Nang</span>
+        <span>2026</span>
     </footer>
 
-    <!-- Lucide Icons CDN -->
-    <script src="https://unpkg.com/lucide@latest"></script>
-    <!-- JavaScript Application Logic -->
-    <script src="script.js"></script>
+    <script src="script.js?v=2" defer></script>
 </body>
 </html>
