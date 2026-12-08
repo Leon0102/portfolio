@@ -133,16 +133,15 @@ function Hero() {
         <div className="hero-copy">
           <motion.p className="badge" initial={{ opacity: 0, y: 10, scale: 0.92 }} animate={{ opacity: 1, y: 0, scale: 1 }} transition={{ ...SPRING, delay: 0.1 }}>
             <i />
-            Full-stack developer in Da Nang
+            Open to freelance and full-time work
           </motion.p>
 
-          <h1 className="hero-title" aria-label="I build the backend, then ship the product.">
-            <SplitText tag="span" className="split" text="I build the" textAlign="left" trigger="load" delay={28} duration={0.9} />
-            <SplitText tag="span" className="split" text="backend, then" textAlign="left" trigger="load" delay={28} duration={0.9} />
+          <h1 className="hero-title" aria-label="Web developer who ships your product, from landing page to checkout.">
+            <SplitText tag="span" className="split" text="Web developer" textAlign="left" trigger="load" delay={28} duration={0.9} />
+            <SplitText tag="span" className="split" text="who ships your" textAlign="left" trigger="load" delay={28} duration={0.9} />
             <span className="hero-last">
-              <SplitText tag="span" className="split" text="ship the" textAlign="left" trigger="load" delay={28} duration={0.9} />
               <RotatingText
-                texts={['product.', 'landing page.', 'admin console.', 'checkout.']}
+                texts={['landing page.', 'web app.', 'SaaS product.', 'online shop.']}
                 highlight
                 highlightColor="#0d1b4c"
                 effect="slide"
@@ -155,7 +154,7 @@ function Hero() {
 
           <BlurText
             className="hero-lead"
-            text="I'm Linh. During the week I work on NestJS microservices at Savvycom. On my own time I design, build and run two small products, from the database to the checkout page."
+            text="I'm Linh, based in Da Nang. I take a product from idea to live site: design, front end, back end, payments and hosting. Two of my own are running now, next to five platforms built for clients."
             delay={28}
             direction="bottom"
             distance={14}
@@ -384,7 +383,7 @@ function Contact() {
     <section className="wrap" id="contact">
       <Reveal className="contact">
         <i className="contact-ring" aria-hidden="true" />
-        <SplitText tag="h2" text="Have a backend to build, or a product to ship end to end?" textAlign="left" splitType="words" delay={45} duration={0.9} rootMargin="-60px" />
+        <SplitText tag="h2" text="Need a website or a product built end to end?" textAlign="left" splitType="words" delay={45} duration={0.9} rootMargin="-60px" />
         <div className="contact-row">
           <Magnet padding={50} magnetStrength={4}>
             <a className="mail" href={`mailto:${email}`}>
